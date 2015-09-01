@@ -7,7 +7,8 @@ This page describes members and activities of the OBO Foundry Editorial Working 
 
 # Details
 
-From the [MissionStatement](http://code.google.com/p/obo-foundry-operations-committee/wiki/MissionStatement): OBO Foundry Editorial WG is involved in reviewing OBO Foundry ontologies and policy setting. Primary tasks are to conduct reviews, but also include all activities that enable that process, such as tool building for automated validation, website maintenance of the review results, or leading calls and taking notes. 
+The primary task of the OBO Foundry Editorial working group is to review candidate OBO Foundry ontologies. The group is also tasked with activities that enable that process, such as clarifying OBO Foundry principles and policies, documenting the review pipeline, and building tools for automated validation.
+
 
 ## Scope
 
