@@ -1,15 +1,13 @@
 This page deals with policies and guidelines for the process of ontology review, particularly operational aspects such as:
-
-    which ontologies should be reviewed, and in what order?
-    how should reviewers be chosen?
-    what is the workflow for conducting a review?
-    how will conflicts be resolved? 
+* which ontologies should be reviewed, and in what order?
+* how should reviewers be chosen?
+* what is the workflow for conducting a review?
+* how will conflicts be resolved? 
 
 ##How to request an ontology review
-
-    Go to the OBO Foundry Operations Committee issue tracker.
-    Click on "New issue".
-    Type "Review request:Name of Ontology" in the subject header. 
+* Go to the OBO Foundry Operations Committee issue tracker.
+* Click on "New issue".
+* Type "Review request:Name of Ontology" in the subject header. 
 
 ##Ontology review priority
 Ontologies will be reviewed in the order in which the review request is received.
