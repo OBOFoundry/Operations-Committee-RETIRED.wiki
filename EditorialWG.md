@@ -21,7 +21,7 @@ Current activities are focused on creating guidelines for reviews. Once those gu
 
 ## Draft guidelines and policies
 
-[Ontology review process guidelines](http://code.google.com/p/obo-foundry-operations-committee/wiki/ReviewProcessGuidelines)
+[Editorial WG: Ontology review process]
 
 [Ontology review criteria policies](http://code.google.com/p/obo-foundry-operations-committee/wiki/ReviewCriteriaPolicies)
 
