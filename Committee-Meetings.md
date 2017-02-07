@@ -1,4 +1,5 @@
 # meetings
+See new meetings page at http://obofoundry.org/docs/CommitteeMeetings.html
 
 # Introduction
 
